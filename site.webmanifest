@@ -1,0 +1,15 @@
+{
+  "name": "Instituto Claridad",
+  "short_name": "Claridad",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F4EFE8",
+  "theme_color": "#0F1A33",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
